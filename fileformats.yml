@@ -1911,10 +1911,10 @@ fmt/332:
     - .apr
     - .def
 fmt/340:
-  name: ""
+  name: "Lotus WordPro Document (97/Millennium)"
   action: convert
   convert:
-    tool: symphovert
+    tool: document
     output: odt
   extensions:
     - .lwp
@@ -4905,7 +4905,7 @@ x-fmt/340:
   name: Lotus WordPro Document
   action: convert
   convert:
-    tool: symphovert
+    tool: document
     output: odt
   extensions:
     - .lwp
